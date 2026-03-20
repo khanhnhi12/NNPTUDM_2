@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "posts": [
+    {
+      "id": "1",
+      "title": "U23 Viet Nam",
+      "views": "300",
+      "isDeleted": false
+    }
+  ],
+  "comments": [
+    {
+      "text": "Hay qua nha",
+      "postId": "1",
+      "isDeleted": false,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "text": "Quá tuyệt",
+      "postId": "1",
+      "isDeleted": false
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}

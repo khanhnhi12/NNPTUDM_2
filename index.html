@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý Posts & Comments</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>1. Quản lý Bài viết (Posts)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Tiêu đề (Title)</th>
+          <th>Lượt xem (Views)</th>
+          <th>Trạng thái</th>
+          <th>Thao tác</th>
+        </tr>
+      </thead>
+      <tbody id="post-table-body"></tbody>
+    </table>
+
+    <div class="form-container">
+      <label>Post:</label>
+      <input type="text" id="post_id_txt" placeholder="ID (Auto)" disabled />
+      <input type="text" id="post_title_txt" placeholder="Nhập tiêu đề" />
+      <input type="number" id="post_view_txt" placeholder="Nhập lượt xem" />
+      <input type="button" id="btn-save-post" value="SAVE POST" />
+    </div>
+
+    <hr style="width: 100%; margin: 30px 0" />
+
+    <h2>2. Quản lý Bình luận (Comments)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nội dung (Text)</th>
+          <th>Post ID</th>
+          <th>Thao tác</th>
+        </tr>
+      </thead>
+      <tbody id="comment-table-body"></tbody>
+    </table>
+
+    <div class="form-container">
+      <label>Comment:</label>
+      <input type="text" id="cmt_id_txt" placeholder="ID (Auto)" disabled />
+      <input type="text" id="cmt_text_txt" placeholder="Nhập nội dung" />
+      <input type="text" id="cmt_postid_txt" placeholder="Nhập Post ID" />
+      <input type="button" id="btn-save-cmt" value="SAVE COMMENT" />
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
